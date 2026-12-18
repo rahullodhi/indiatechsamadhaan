@@ -1,0 +1,83 @@
+.erp-map h2{font-size:clamp(33px,4vw,54px);max-width:20ch;line-height:1.08;letter-spacing:-.053em;margin:0;color:var(--ink)}
+.erp-map h2 span{color:#52645f}
+.erp-map p{max-width:710px;color:var(--muted);font-size:clamp(16px,1.35vw,19px);line-height:1.7;margin:22px 0 0}
+.erp-map h3{margin:clamp(32px,5vw,62px) 0 26px;font-size:clamp(17px,1.55vw,21px);letter-spacing:-.025em}
+.erp-map svg{fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.module-map{display:grid;grid-template-columns:repeat(4,1fr);column-gap:2%;grid-template-rows:auto 100px auto}
+.module-map button{background:white;text-align:left;border-radius:14px;border:1px solid #dce6e0;padding:clamp(14px,1.45vw,22px);box-shadow:0 12px 24px -15px #16382730;font-weight:600;line-height:1.4;transition:border-color .3s,box-shadow .3s}
+.module-map button:hover,.module-map button:focus-visible{border-color:var(--green);box-shadow:0 10px 22px #087e5617}
+.module-map button svg{display:block;width:35px;padding:8px;border-radius:9px;background:#e9f7e9;color:var(--green);margin-bottom:12px}
+.map-rail{grid-row:2;grid-column:1/-1;position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:2%;pointer-events:none}
+.map-rail:before,.map-rail i{background:#bfd4c8}
+.map-rail:before{content:'';position:absolute;inset:50% 0 auto;height:1px}
+.map-rail i{width:1px;justify-self:center;position:relative}
+.map-rail i:after{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);border:2px solid var(--green);background:white;width:8px;height:8px;border-radius:50%}
+.map-rail strong,.office-hub,.tool-slip,.tool-alert,.mini-tabs,.sheet-slip{position:absolute;transform:translate(-50%,-50%) rotate(var(--angle,0deg));left:50%;top:50%;background:white;box-shadow:0 9px 20px -8px #2540572b}
+.map-rail strong{display:flex;align-items:center;gap:10px;border:1px solid var(--green);border-radius:32px;white-space:nowrap;padding:8px 16px 8px 9px;font-size:14px}
+.map-rail svg,.office-hub svg{width:28px;background:var(--green);color:white;border-radius:50%;padding:6px}
+.tool-section{background:linear-gradient(130deg,#ebf5ff,#edf8fa)}
+.tool-map{position:relative;isolation:isolate;aspect-ratio:1.9;margin-top:clamp(28px,4vw,54px);background:linear-gradient(120deg,#e4f2ff,#fbfcfd 56%,#f8f5ef);border:1px solid white;border-radius:24px;box-shadow:0 24px 46px -22px #1e446340;color:#1c3445}
+.tool-routes{width:100%;height:100%;position:absolute;inset:0;color:#bdcbd2;stroke-dasharray:12 15}
+.tool-slip,.tool-alert,.mini-tabs,.sheet-slip{display:flex;align-items:center;gap:.45em;font-size:clamp(11px,1.04vw,15px);padding:.65em .95em;border-radius:8px;white-space:nowrap;font-weight:600}
+.tool-slip svg{width:1.18em;color:#536b77}
+.office-hub{top:47%;display:grid;justify-items:center;text-align:center;gap:6px;max-width:20%;padding:1.2em;border:2px solid #15384b;border-radius:16px;font-size:clamp(13px,1.35vw,20px);box-shadow:0 12px 32px #1746602b}
+.office-hub svg{background:#103d57;width:2.3em;padding:.55em}
+.office-hub span{font-size:.76em;color:#60707a}
+.mini-tabs{top:4%;font-size:clamp(8px,.76vw,12px);color:#d58d68}
+.mini-tabs span{color:#d8bc49}.mini-tabs b{color:#078256}
+.sheet-slip{top:35%;left:47%;display:block;font-size:clamp(9px,.95vw,13px);color:#71818a}
+.sheet-slip div{height:5em;margin-top:.7em;background:repeating-linear-gradient(#c8ddd9 0 1px,transparent 1px 12px),repeating-linear-gradient(90deg,#c8ddd9 0 1px,transparent 1px 36px)}
+.message-slip{background:#e0fad8;top:22%;left:58%;--angle:-5deg}
+.tabs-slip{background:#fff2ca;top:39%;left:20%;--angle:3deg}
+.map-caption{margin-top:26px;display:grid;gap:4px;font-size:clamp(18px,2vw,25px);letter-spacing:-.035em}
+.map-caption a{font-size:.86em;color:var(--green);justify-self:start}
+.map-caption a:hover{text-decoration:underline}
+@media(max-width:800px){
+ .module-map{grid-template-columns:repeat(2,1fr);grid-template-rows:auto auto 66px auto auto;gap:12px}
+ .module-map button{font-size:14px;padding:13px}
+ .map-rail{grid-row:3;grid-template-columns:1fr 1fr}
+ .map-rail i{height:calc(100% + 24px);margin-top:-12px}
+ .map-rail i:nth-child(n+3){display:none}
+ .map-rail strong{font-size:12px;gap:6px;padding:6px 10px}
+ .tool-map{aspect-ratio:1.33}
+ .office-hub{max-width:31%;padding:12px}
+ .tool-slip,.tool-alert{padding:.55em}
+ .mini-tabs{display:none}
+}
+@media(max-width:600px){
+ .tool-map{aspect-ratio:auto;height:clamp(410px,105vw,495px);border-radius:16px}
+ .tool-slip,.tool-alert{font-size:clamp(9px,2.65vw,12px);gap:3px}
+ .tool-slip{left:clamp(41px,var(--x),calc(100% - 41px))!important}
+ .office-hub{max-width:40%;font-size:12px;line-height:1.25;padding:10px 6px}
+ .office-hub span{font-size:10px}
+ .sheet-slip{top:34%;left:48%;font-size:8px}
+ .tabs-slip{top:66%;left:26%}
+ .message-slip{top:23%;left:43%}
+ .tool-slip:nth-of-type(5){left:91%!important}
+ .tool-slip:nth-of-type(9){left:14%!important}
+}
+@media(prefers-reduced-motion:no-preference){
+ .map-visible.module-map button{animation:map-card-in .65s calc(var(--n)*.09s) backwards}
+ .map-visible .map-rail:before{animation:map-wire 1.2s .2s backwards}
+ .map-visible .map-rail i:after{animation:map-signal 1.8s .8s 2}
+ .map-visible .tool-routes path{animation:map-dashes 2.2s linear 2}
+ .map-visible .tool-slip{animation:map-drift 3.4s ease-in-out calc(var(--n)*-.3s) 2}
+ .map-visible .sheet-slip,.map-visible .tool-alert{animation:map-pop .75s .7s backwards}
+ .map-visible .message-slip{animation-delay:1.4s}
+ .map-visible .tabs-slip{animation-delay:2.1s}
+ @keyframes map-card-in{from{opacity:0;transform:translateY(16px)}}
+ @keyframes map-wire{from{transform:scaleX(0)}}
+ @keyframes map-signal{50%{box-shadow:0 0 0 9px #07825618;background:#86e8bf}}
+ @keyframes map-dashes{to{stroke-dashoffset:-81}}
+ @keyframes map-drift{50%{translate:0 -7px}}
+ @keyframes map-pop{from{opacity:0;translate:0 16px;scale:.88}}
+}
+@media(min-width:801px) and (max-width:1020px){
+ .map-rail strong{font-size:12px;gap:5px;padding:6px 8px}
+ .map-rail svg{width:23px}
+}
+@media(max-width:380px){
+ .tool-slip:nth-of-type(9){left:13%!important}
+ .office-hub{max-width:38%}
+ .map-rail strong{font-size:11px}
+}

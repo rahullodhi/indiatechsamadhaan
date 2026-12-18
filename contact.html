@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us | India Tech Samadhan</title><meta name="description" content="Plan a personalised school management demo with India Tech Samadhan.">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="pages.css"><link rel="stylesheet" href="story.css">
+</head><body data-page="contact"><header></header>
+<main class="inside story"><div class="wrap"><div class="crumb"><a href="index.html">Home</a> / <span>Contact Us</span></div>
+
+<section class="demo-banner">
+<div><img width="146" src="india-tech-samadhan.webp" alt="India Tech Samadhan">
+<small>School management software</small>
+<h1>See how <em>your school</em> could run.</h1>
+<p>Choose a starting point for your demo, from the first admission enquiry to the final report card.</p>
+<a href="#schedule" class="pill red">Book My Demo →</a></div>
+<div class="laptop"><img src="school-preview.webp" alt="Sunrise Public School website on laptop and mobile browsers">
+<b>Admissions <span>New enquiry</span></b><b>Exams <span>Schedule updated</span></b></div></section>
+<section id="schedule" class="space"><h2>Schedule Your <em>Personalised Demo</em></h2>
+<div class="contact-grid"><div class="form-panel">
+<p class="demo-note">Demo mode · You can preview your request. Nothing is sent or booked.</p>
+<form id="request-form">
+<label>Your name <i>*</i><input name="Name" autocomplete="name" required maxlength="90" pattern=".*\S.*" placeholder="Enter your name"></label>
+<label>Designation <i>*</i><input name="Designation" autocomplete="organization-title" required pattern=".*\S.*" placeholder="Principal"></label>
+<label>School name <i>*</i><input name="School" autocomplete="organization" required maxlength="130" pattern=".*\S.*" placeholder="Enter school name"></label>
+<label>No. of students <i>*</i><input name="Students" type="number" min="1" required placeholder="500"></label>
+<label>Phone number <i>*</i><input name="Phone" type="tel" autocomplete="tel" required pattern="(?:\+91[ ]?)?[0-9]{5}[ ]?[0-9]{5}" title="Enter a 10-digit number, optionally with +91" placeholder="+91 XXXXX XXXXX"></label>
+<label>Email address <i>*</i><input name="Email" type="email" autocomplete="email" required placeholder="name@school.example"></label>
+<label>City<input name="City" autocomplete="address-level2" placeholder="Enter city"></label>
+<label>State<input name="State" autocomplete="address-level1" placeholder="Enter state"></label>
+<label class="full">What do you want to improve first? <i>*</i><select required name="Topic"><option value="">Choose a topic</option><option>General enquiry</option><option>Support</option><option value="Migration">Switching from another system</option><option>School website</option><option>Pricing</option><option>Admissions</option><option>Attendance</option><option>Fees</option><option>Exams and results</option><option>Parent communication</option></select></label>
+<label>Preferred date<input type="date" name="Preferred date"></label><label>Plan<select name="Plan"><option>Help me choose</option><option>Starter</option><option>Professional</option><option>Enterprise</option></select></label>
+<label class="full">Message<textarea rows="3" name="Message" maxlength="1500" placeholder="Tell us about your school"></textarea></label>
+<div class="full verify"><strong>Verify you’re human</strong><button type="button" id="refresh" aria-label="Change question">↻</button>
+<label><span id="sum" aria-live="polite"></span> <i>*</i><input id="answer" required type="number" placeholder="Answer"></label></div>
+<button class="pill red full">Preview request →</button></form>
+<div id="preview" hidden><h3 tabindex="-1">Request preview</h3><dl></dl><button class="pill outline" type="button">Edit details</button></div></div>
+<aside><div><h3>Contact Info</h3><small>Sample details</small><p>+91 XXXXX XXXXX<br>hello@school.example</p><p>India Tech Samadhan<br>Gwalior, Madhya Pradesh</p></div>
+<div class="call-photo" role="img" aria-label="Illustrative photo of a school software consultant on a call"></div></aside></div></section>
+<section class="split space audience"><div class="meeting-photo" role="img" aria-label="Illustrative photo of a group in a meeting"></div>
+<div><small>Who this demo is for</small><h2>For the people behind <em>school decisions.</em></h2>
+<dl><dt>School owners</dt><dd>Review admissions and fee collections together.</dd><dt>Principals</dt><dd>Follow class attendance and academic progress.</dd><dt>Office teams</dt><dd>See how an enquiry becomes a student record.</dd><dt>School groups</dt><dd>Compare the reporting needs of each campus.</dd></dl></div></section>
+</div></main><footer class="site-footer"></footer>
+<script src="modules.js"></script><script src="site.js"></script><script src="story.js"></script></body></html>
